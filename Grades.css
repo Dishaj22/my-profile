@@ -1,0 +1,79 @@
+/* ====== General Page Styling ====== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ====== Header ====== */
+header {
+    background-color: #005f99;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ====== Main Section ====== */
+main {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+main h2 {
+    text-align: center;
+    color: #005f99;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* ====== Table Styling ====== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 16px;
+}
+
+caption {
+    caption-side: top;
+    font-weight: bold;
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #0077b6;
+    color: white;
+    text-transform: uppercase;
+}
+
+tr:hover {
+    background-color: #e3f2fd;
+    transition: 0.3s;
+}
+
+/* ====== Footer ====== */
+footer {
+    text-align: center;
+    background-color: #005f99;
+    color: white;
+    padding: 15px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}

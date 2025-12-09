@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="Form.css" />
+</head>
+<body>
+    <form action="/Submit Registion"method="Post">
+
+        <h2>Username</h2>
+        <input type="text" placeholder="Enter username" required />
+
+        <h2>Password</h2>
+        <input type="password" placeholder="Enter password" required />
+
+        <p>Choose your gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="Female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <p>Select your hobbies:</p>
+        <input type="checkbox" id="reading" name="hobby" value="reading">
+        <label for="reading">Reading</label>
+
+        <input type="checkbox" id="music" name="hobby" value="music">
+        <label for="music">Music</label><br>
+
+        <p>Select your country</p>
+        <select name="country" id="country"><br>
+          <option value="india">India</option>
+          <option value="usa">USA</option>
+          <option value="uk">UK</option>
+          <option value="Korea">Korea</option>
+        </select>
+
+        <p>Bio:</p>
+        <label for="message"></label>
+        <textarea name="message"placeholder="Tell us about yourself"></textarea><br>
+        <br>
+        <input type="Register"value="Submit">
+
+</form>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Submit Feedback</title>
+    <link rel="stylesheet" href="Feedback.css">
+
+</head>
+<body>
+    <header>
+        <h1>Submit Feedback</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Profile.html">Profile</a></li>
+            <li><a href="course.html">Course</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="Feedback.html">Feedback</a></li>
+            <li><a href="Grades.html">Grades</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label>How did you find the course?</label><br>
+            <input type="radio" id="good" name="rating" value="good">
+            <label for="good">Good</label>
+            <input type="radio" id="average" name="rating" value="average">
+            <label for="average">Average</label>
+            <input type="radio" id="poor" name="rating" value="poor">
+            <label for="poor">Poor</label><br><br>
+
+            <label for="type">Feedback Type:</label><br>
+            <select id="type" name="type">
+                <option>General</option>
+                <option>Website</option>
+                <option>Courses</option>
+                <option>Other</option>
+            </select><br><br>
+
+            <label for="message">Your Feedback:</label><br>
+            <textarea id="message" rows="5" cols="40"></textarea><br><br>
+
+            <input type="checkbox" id="agree" name="agree">
+            <label for="agree">I agree to share my feedback</label><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+</html>

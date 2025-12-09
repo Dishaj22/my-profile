@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="vss.css" />
+</head>
+<body>
+  <div class="form-container">
+    <form>
+      <h2>Register</h2>
+
+      <label>Username:</label>
+      <input type="text" placeholder="Enter username" required />
+
+      <label>Password:</label>
+      <input type="password" placeholder="Enter password" required />
+
+      <label>Gender:</label>
+      <div class="gender-box">
+        <label><input type="radio" name="gender" /> Male</label>
+        <label><input type="radio" name="gender" /> Female</label>
+      </div>
+
+      <label>Hobbies:</label>
+      <div class="hobby-box">
+        <label><input type="checkbox" /> Reading</label>
+        <label><input type="checkbox" /> Music</label>
+      </div>
+
+      <label>Country:</label>
+      <select>
+        <option>Select your country</option>
+        <option>India</option>
+        <option>USA</option>
+        <option>UK</option>
+        <option>Canada</option>
+      </select>
+
+      <label>Bio:</label>
+      <textarea placeholder="Tell us about yourself..."></textarea>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>

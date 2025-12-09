@@ -1,0 +1,58 @@
+/* Basic CSS for Registration Form */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+form {
+  background-color: white;
+  width: 400px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2, p {
+  color: #4070b8;
+  margin-bottom: 5px;
+  border-radius: 4px;
+  
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #8890bb;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+input[type="submit"] {
+  background-color: #207bcf;
+  color: rgb(124, 131, 196);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="Register"]:hover {
+  background-color: #174b99;
+}
+
+textarea {
+  height: 80px;
+}

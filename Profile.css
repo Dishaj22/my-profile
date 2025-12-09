@@ -1,0 +1,121 @@
+/* General Page Setup */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #0078d7;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+    letter-spacing: 1px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #005fa3;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    padding: 14px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #005fa3;
+    border-radius: 4px;
+}
+
+/* Main Section */
+main {
+    max-width: 800px;
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Profile Image */
+main img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid #0078d7;
+    margin-bottom: 20px;
+}
+
+/* Headings */
+main h2, main h3 {
+    color: #005fa3;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+main p {
+    font-size: 1.05em;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+/* Lists */
+main ul, main ol {
+    text-align: left;
+    display: inline-block;
+    margin-top: 10px;
+    padding-left: 30px;
+    font-size: 1em;
+}
+
+main li {
+    margin-bottom: 6px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    main {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    main img {
+        width: 120px;
+        height: 120px;
+    }
+}
